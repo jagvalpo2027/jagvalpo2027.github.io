@@ -13,7 +13,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system
 h1,h2,h3{font-family:var(--serif);line-height:1.12;margin:0;font-weight:500;text-wrap:balance}
 h2{font-size:clamp(34px,5vw,50px);margin-bottom:14px}h3{font-size:23px}
 p{margin:0 0 14px;max-width:68ch}a{color:var(--gold);text-underline-offset:4px}
-.band{padding:clamp(52px,8vw,104px) max(5vw,16px)}.band>*{max-width:1200px;margin-inline:auto}.alt{background:var(--alt)}
+.band{padding:clamp(52px,8vw,104px) max(5vw,16px)}.band>*{max-width:1068px;margin-inline:auto}.alt{background:var(--alt)}
 .lead{color:var(--soft);margin-bottom:34px}.head{margin-bottom:34px}.head p{color:var(--soft);margin:0}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 26px;border-radius:99px;border:1px solid transparent;background:#f2b63d;color:#1d1503;font:600 16px Inter,sans-serif;text-decoration:none;cursor:pointer}
 .btn:hover{background:#ffca5e}.btn.ghost{background:#fff;color:#00567d}.btn.ghost:hover{background:#e3f1f5}
@@ -25,12 +25,12 @@ p{margin:0 0 14px;max-width:68ch}a{color:var(--gold);text-underline-offset:4px}
 .about{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(28px,5vw,72px)}
 </style></head><body>
 <style>
-header{position:sticky;top:0;z-index:9;background:#005168;--ink:#fff;--soft:#d5e8ec;--card:#0b6a84;--line:#3b8296;--bg:#005168;color:#fff;display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px)}
+header{--g:max(5vw,16px,calc((100vw - 1068px)/2));position:sticky;top:0;z-index:9;background:#005168;--ink:#fff;--soft:#d5e8ec;--card:#0b6a84;--line:#3b8296;--bg:#005168;color:#fff;display:flex;align-items:center;gap:20px;padding:10px var(--g)}
 .brand{display:flex;gap:12px;align-items:center;color:var(--ink);text-decoration:none;margin-right:auto;font:500 20px/1.15 var(--serif)}
 .brand svg{width:42px;height:42px;flex:none}.brand small{display:block;font:400 13px/1.4 Inter,sans-serif;color:var(--soft)}
-nav{display:flex;gap:4px}nav a{color:var(--soft);text-decoration:none;font-size:15px;padding:11px 9px;border-radius:9px}nav a:hover{color:var(--ink);background:var(--card)}
+nav{display:flex;gap:4px}nav a{color:var(--soft);text-decoration:none;font-size:15px;padding:11px 7px;border-radius:9px}nav a:hover{color:var(--ink);background:var(--card)}
 #menu{display:none;width:48px;height:48px;border-radius:13px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;flex:none}
-@media(max-width:1080px){#menu{display:grid;place-items:center}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px) 18px;grid-template-columns:1fr 1fr}nav.open{display:grid}nav a{font-size:17px}}
+@media(max-width:1180px){#menu{display:grid;place-items:center}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px) 18px;grid-template-columns:1fr 1fr}nav.open{display:grid}nav a{font-size:17px}}
 </style>
 <header>
 <a class="brand" href="#inicio"><svg viewBox="0 0 42 42" fill="none" stroke="#fff" stroke-width="1.5" aria-hidden="true"><ellipse cx="21" cy="7" rx="16" ry="5"/><ellipse cx="21" cy="35" rx="16" ry="5"/><path d="M5 7c8 9 8 19 0 28M37 7c-8 9-8 19 0 28M13 11c4 8 4 20 0 28M29 11c-4 8-4 20 0 28M21 12v28M11 21c5 3 15 3 20 0"/></svg><span>Jornadas de Análisis Geométrico<small>Valparaíso, enero de 2027</small></span></a>
@@ -39,23 +39,24 @@ nav{display:flex;gap:4px}nav a{color:var(--soft);text-decoration:none;font-size:
 </header>
 
 <style>
-#inicio{position:relative;overflow:hidden;color:#fff;background:linear-gradient(#005168,#0c6f90 38%,#087f9f 62%,#8fbdb9 80%,#ebe8c9 92%)}
-.hero{position:relative;z-index:1;max-width:1200px;margin:auto;width:calc(100% - max(10vw,32px));padding:clamp(24px,3.4vw,44px) 0 0}
+#inicio{position:relative;overflow:hidden;color:#fff;background:linear-gradient(#005168,#0c6f90 38%,#087f9f 62%,#00638f)}
+.hero{position:relative;z-index:1;max-width:1068px;margin:auto;width:calc(100% - max(10vw,32px));padding:clamp(24px,3.4vw,44px) 0 0}
 .hero .logo{display:block;width:min(100%,470px);height:auto;margin-bottom:clamp(24px,3.4vw,44px)}
 .hero h1{font-size:clamp(40px,6vw,72px);font-weight:400;line-height:1.06;letter-spacing:-.015em}
 .hero .fecha{font:400 clamp(25px,3.2vw,38px)/1.2 var(--serif);margin:18px 0 14px}
 .hero p{font-size:18px;max-width:36em}.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
-.foto{display:block;width:100%;height:clamp(230px,34vw,560px);object-fit:cover;object-position:50% 60%;margin-top:26px;-webkit-mask:linear-gradient(#0000,#000 16%);mask:linear-gradient(#0000,#000 16%)}
+.foto{position:relative;z-index:1;display:block;width:calc(100% - max(10vw,32px));max-width:1068px;height:auto;aspect-ratio:2136/632;object-fit:cover;object-position:60% 50%;margin:36px auto clamp(28px,4vw,48px);border-radius:18px;box-shadow:0 16px 40px #002a3a66}
+@media(max-width:600px){.foto{aspect-ratio:3/2}}
 #malla{position:absolute;right:-9%;top:-6%;width:min(62vw,860px);opacity:.6}
 @media(max-width:700px){#malla{width:120vw;right:-60%;top:4%;opacity:.35}}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px 40px;margin:0;background:#00567d;color:#fff;padding:26px max(5vw,16px)}.facts div{border-left:2px solid #f2b63d;padding-left:16px}.facts dt{color:#cfe6ee;font-size:15px}.facts dd{margin:0;font-weight:600}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px 40px;margin:0;background:#00567d;color:#fff;padding:26px max(5vw,16px,calc((100vw - 1068px)/2))}.facts div{border-left:2px solid #f2b63d;padding-left:16px}.facts dt{color:#cfe6ee;font-size:15px}.facts dd{margin:0;font-weight:600}
 </style>
 <section id="inicio"><svg id="malla" viewBox="0 0 800 800" fill="none" stroke="#e4f4f8" stroke-width="1.5" aria-hidden="true"></svg>
 <div class="hero"><img class="logo" src="logo-usm.png" width="744" height="116" alt="Universidad Técnica Federico Santa María, Departamento de Matemática">
 <h1>Jornadas de Análisis<br>Geométrico en Valparaíso</h1><p class="fecha">18 y 19 de enero de 2027</p>
 <p>Dos días de charlas y un minicurso para reunir a investigadores, estudiantes y personas interesadas en el análisis geométrico.</p>
 <div class="cta"><a class="btn" href="#inscripcion">Inscripción gratuita</a><a class="btn ghost" href="#programa">Ver programa</a></div></div>
-<img class="foto" src="valparaiso.jpg" alt="Vista de los cerros y el puerto de Valparaíso">
+<img class="foto" src="cerros.jpg" width="2136" height="632" alt="Vista de los cerros y el puerto de Valparaíso">
 <dl class="facts"><div><dt>Fechas</dt><dd>Lunes 18 y martes 19 de enero</dd></div><div><dt>Lugar</dt><dd>USM, Casa Central Valparaíso, sala C201</dd></div><div><dt>Minicurso</dt><dd>Pedro Gaspar, ambas mañanas</dd></div></dl>
 </section>
 
@@ -94,7 +95,7 @@ nav{display:flex;gap:4px}nav a{color:var(--soft);text-decoration:none;font-size:
 <div class="card"><h3>Hospedaje</h3><p id="hosp"></p></div><div class="card"><h3>Alimentación</h3><p id="alim"></p></div></div></section>
 
 <style>#comite .about>div>h3{margin-bottom:16px}.lista{list-style:none;margin:0;padding:0}.lista li{border-top:1px solid var(--line);padding:15px 0}.lista b{display:block}.lista span:not(.pend){color:var(--soft)}
-footer{background:#005168;--ink:#fff;--soft:#d5e8ec;--gold:#fff;padding:34px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;color:var(--soft)}footer b{font:500 20px var(--serif);color:var(--ink);margin-right:auto}footer a{padding:10px 0}</style>
+footer{padding-inline:max(5vw,16px,calc((100vw - 1068px)/2))!important;background:#005168;--ink:#fff;--soft:#d5e8ec;--gold:#fff;padding:34px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;color:var(--soft)}footer b{font:500 20px var(--serif);color:var(--ink);margin-right:auto}footer a{padding:10px 0}</style>
 <section class="band" id="comite"><div class="head"><h2>Comité organizador y contacto</h2></div><div class="about"><div><h3>Comité</h3><ul class="lista" id="org"></ul></div><div><h3>Instituciones que apoyan</h3><ul class="lista" id="inst"></ul></div><div><h3>Contacto</h3><ul class="lista" id="mail"></ul></div></div>
 <p style="margin-top:44px"><a href="https://sites.google.com/view/jagv/p%C3%A1gina-principal">Ver la edición anterior, julio de 2024</a></p></section>
 <footer><b>Jornadas de Análisis Geométrico en Valparaíso</b><a href="#programa">Programa</a><a href="#inscripcion">Inscripción</a><span>18 y 19 de enero de 2027</span></footer>
