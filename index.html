@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jornadas de Análisis Geométrico</title>
+<meta name="claude:search" content="Sitio web de unas jornadas de matemática de dos días en Valparaíso. Reúne inscripción con enlace al formulario, afiche, minicurso y conferencistas, programa preliminar por día, títulos y resúmenes, información práctica, comité y contacto. Cielo turquesa, foto de los cerros y una malla geométrica en la portada. También se busca como congreso, workshop o conferencia.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--alt:#f0eed6;--card:#fff;--line:#c9d6d3;--ink:#0b2f3f;--soft:#3f5c68;--gold:#00638f;--ice:#00638f;--serif:'Playfair Display',Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;margin:0;font-weight:500;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,50px);margin-bottom:14px}h3{font-size:23px}
+p{margin:0 0 14px;max-width:68ch}a{color:var(--gold);text-underline-offset:4px}
+.band{padding:clamp(52px,8vw,104px) max(5vw,16px)}.band>*{max-width:1200px;margin-inline:auto}.alt{background:var(--alt)}
+.lead{color:var(--soft);margin-bottom:34px}.head{margin-bottom:34px}.head p{color:var(--soft);margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 26px;border-radius:99px;border:1px solid transparent;background:#f2b63d;color:#1d1503;font:600 16px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#ffca5e}.btn.ghost{background:#fff;color:#00567d}.btn.ghost:hover{background:#e3f1f5}
+:focus-visible{outline:3px solid var(--ice);outline-offset:3px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}.card p:last-child{margin:0}.card p{color:var(--soft)}.card h3{margin-bottom:8px}.ev h3{margin:0!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+.pend{display:inline-block;border:1px dashed #5b93a8;border-radius:99px;padding:3px 13px;font:500 14px/1.6 Inter,sans-serif;color:var(--ice)}
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(28px,5vw,72px)}
+</style></head><body>
+<style>
+header{position:sticky;top:0;z-index:9;background:#005168;--ink:#fff;--soft:#d5e8ec;--card:#0b6a84;--line:#3b8296;--bg:#005168;color:#fff;display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px)}
+.brand{display:flex;gap:12px;align-items:center;color:var(--ink);text-decoration:none;margin-right:auto;font:500 20px/1.15 var(--serif)}
+.brand svg{width:42px;height:42px;flex:none}.brand small{display:block;font:400 13px/1.4 Inter,sans-serif;color:var(--soft)}
+nav{display:flex;gap:4px}nav a{color:var(--soft);text-decoration:none;font-size:15px;padding:11px 9px;border-radius:9px}nav a:hover{color:var(--ink);background:var(--card)}
+#menu{display:none;width:48px;height:48px;border-radius:13px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;flex:none}
+@media(max-width:1080px){#menu{display:grid;place-items:center}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px) 18px;grid-template-columns:1fr 1fr}nav.open{display:grid}nav a{font-size:17px}}
+</style>
+<header>
+<a class="brand" href="#inicio"><svg viewBox="0 0 42 42" fill="none" stroke="#fff" stroke-width="1.5" aria-hidden="true"><ellipse cx="21" cy="7" rx="16" ry="5"/><ellipse cx="21" cy="35" rx="16" ry="5"/><path d="M5 7c8 9 8 19 0 28M37 7c-8 9-8 19 0 28M13 11c4 8 4 20 0 28M29 11c-4 8-4 20 0 28M21 12v28M11 21c5 3 15 3 20 0"/></svg><span>Jornadas de Análisis Geométrico<small>Valparaíso, enero de 2027</small></span></a>
+<button id="menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><svg width="24" height="24" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<nav id="nav" aria-label="Principal"><a href="#inscripcion">Inscripción</a><a href="#conferencistas">Conferencistas</a><a href="#programa">Programa</a><a href="#resumenes">Resúmenes</a><a href="#info">Información práctica</a><a href="#comite">Comité y contacto</a></nav>
+</header>
+
+<style>
+#inicio{position:relative;overflow:hidden;color:#fff;background:linear-gradient(#005168,#0c6f90 38%,#087f9f 62%,#8fbdb9 80%,#ebe8c9 92%)}
+.hero{position:relative;z-index:1;max-width:1200px;margin:auto;width:calc(100% - max(10vw,32px));padding:clamp(24px,3.4vw,44px) 0 0}
+.hero .logo{display:block;width:min(100%,470px);height:auto;margin-bottom:clamp(24px,3.4vw,44px)}
+.hero h1{font-size:clamp(40px,6vw,72px);font-weight:400;line-height:1.06;letter-spacing:-.015em}
+.hero .fecha{font:400 clamp(25px,3.2vw,38px)/1.2 var(--serif);margin:18px 0 14px}
+.hero p{font-size:18px;max-width:36em}.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.foto{display:block;width:100%;height:clamp(230px,34vw,560px);object-fit:cover;object-position:50% 60%;margin-top:26px;-webkit-mask:linear-gradient(#0000,#000 16%);mask:linear-gradient(#0000,#000 16%)}
+#malla{position:absolute;right:-9%;top:-6%;width:min(62vw,860px);opacity:.6}
+@media(max-width:700px){#malla{width:120vw;right:-60%;top:4%;opacity:.35}}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px 40px;margin:0;background:#00567d;color:#fff;padding:26px max(5vw,16px)}.facts div{border-left:2px solid #f2b63d;padding-left:16px}.facts dt{color:#cfe6ee;font-size:15px}.facts dd{margin:0;font-weight:600}
+</style>
+<section id="inicio"><svg id="malla" viewBox="0 0 800 800" fill="none" stroke="#e4f4f8" stroke-width="1.5" aria-hidden="true"></svg>
+<div class="hero"><img class="logo" src="logo-usm.png" width="744" height="116" alt="Universidad Técnica Federico Santa María, Departamento de Matemática">
+<h1>Jornadas de Análisis<br>Geométrico en Valparaíso</h1><p class="fecha">18 y 19 de enero de 2027</p>
+<p>Dos días de charlas y un minicurso para reunir a investigadores, estudiantes y personas interesadas en el análisis geométrico.</p>
+<div class="cta"><a class="btn" href="#inscripcion">Inscripción gratuita</a><a class="btn ghost" href="#programa">Ver programa</a></div></div>
+<img class="foto" src="valparaiso.jpg" alt="Vista de los cerros y el puerto de Valparaíso">
+<dl class="facts"><div><dt>Fechas</dt><dd>Lunes 18 y martes 19 de enero</dd></div><div><dt>Lugar</dt><dd>USM, Casa Central Valparaíso, sala C201</dd></div><div><dt>Minicurso</dt><dd>Pedro Gaspar, ambas mañanas</dd></div></dl>
+</section>
+
+<style>#inscripcion{background:var(--alt)}#inscripcion .btn.off{background:none;border:1.5px dashed #00638f;cursor:default}#inscripcion .about{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:center}#inscripcion .af img{display:block;width:100%;max-width:350px;height:auto;margin-left:auto;box-shadow:0 14px 34px #0b2f3f40}.af a{display:block}@media(max-width:700px){#inscripcion .about{grid-template-columns:1fr}#inscripcion .af img{margin:auto}}
+.steps{margin:0;padding:0;list-style:none}.steps li{display:flex;justify-content:space-between;gap:20px;border-top:1px solid #0b2f3f4d;padding:15px 0}.steps b{text-align:right}</style>
+<section class="band" id="inscripcion"><div class="about"><div><h2>La participación es gratuita</h2><p>Inscríbete aunque no vayas a dar una charla: nos ayuda a estimar cuántas personas asistirán. En el formulario también puedes indicar si necesitas hospedaje.</p><ul class="steps" style="margin:28px 0"><li>Costo<b>Gratuito</b></li><li>Plazo de confirmación<b id="plazo"></b></li><li>Jornadas<b>18 y 19 de enero de 2027</b></li></ul><div id="boton"></div></div><div class="af"><img src="afiche.jpg" width="1068" height="1424" alt="Afiche oficial de las Jornadas de Análisis Geométrico en Valparaíso, con código QR de inscripción"></div></div></section>
+
+<style>
+.mini-c{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);background:var(--card);border:0;border-radius:22px;background:#00567d;color:#fff;overflow:hidden;margin-bottom:44px!important}
+.mini-c svg{width:100%;height:100%;min-height:260px;display:block;background:#0a7d9c}.mini-c>div{padding:clamp(24px,4vw,44px)}.mini-c h3{font-size:clamp(36px,5vw,54px);margin:4px 0 10px}.mini-c b{color:#ffd37a}.mini-c .pend{color:#fff;border-color:#a9d3e0}
+@media(max-width:700px){.mini-c{grid-template-columns:1fr}.mini-c svg{height:240px}}#gente{grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
+</style>
+<section class="band" id="conferencistas"><div class="head"><h2>Conferencistas y minicurso</h2></div>
+<article class="mini-c"><svg id="cat" viewBox="0 0 400 320" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Dibujo de una catenoide, una superficie mínima"></svg><div><b>Minicurso</b><h3>Pedro Gaspar</h3><p>Facultad de Matemáticas, Pontificia Universidad Católica de Chile</p><p>Lunes 18 y martes 19 de enero, de 10:00 a 11:30, con discusión libre hasta las 12:00.</p><p id="mini-t"></p><p>Dos sesiones para introducir un tema con detalle y plantear problemas abiertos.</p></div></article>
+<h3 style="margin-bottom:20px">Charlas</h3><div class="grid" id="gente"></div></section>
+
+<style>
+#tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--alt);border:1px solid var(--line);border-radius:20px;padding:7px;margin-bottom:18px}
+#tabs button{min-height:54px;border:0;border-radius:14px;background:none;color:var(--soft);font:600 16px/1.25 Inter,sans-serif;cursor:pointer;padding:6px 2px}#tabs button:hover{color:var(--ink)}#tabs [aria-selected=true]{background:var(--gold);color:#fff}
+#dia{padding:0;overflow:hidden}.top{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;padding:26px}.top h3{font-size:clamp(28px,4vw,40px)}.top span{color:var(--soft)}
+.ev{display:grid;grid-template-columns:190px 1fr;border-top:1px solid var(--line)}.ev time{padding:22px 26px;color:var(--gold);font-weight:600;font-variant-numeric:tabular-nums}.ev div{padding:18px 26px;border-left:1px solid var(--line)}
+.ev h3{line-height:1.3}.ev small{display:block;color:var(--soft);font-size:15px}.ev.pausa h3{font:500 17px/1.6 Inter,sans-serif;color:var(--ice)}.ev.pausa{background:#f6f8f4}
+@media(max-width:600px){.ev{grid-template-columns:1fr}.ev time{padding:16px 20px 0}.ev div{border:0;padding:2px 20px 16px}.top{padding:20px}#tabs button{font-size:14px}}
+.ev .pend{margin-top:6px}.ev.mini{background:#d7ebf1}.ev.mini h3{color:var(--gold)}</style>
+<section class="band alt" id="programa"><div class="head"><h2>Programa preliminar</h2><p>Minicurso por la mañana y charlas por la tarde, en la sala C201. El programa está en preparación y puede cambiar.</p></div>
+<div><div id="tabs" role="tablist" aria-label="Día"></div><div class="card" id="dia" role="tabpanel" tabindex="0"></div></div></section>
+
+<style>details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:20px 4px;min-height:44px;font:500 23px/1.3 var(--serif)}summary small{display:block;font:400 15.5px/1.5 Inter,sans-serif;color:var(--soft);padding-left:20px;margin-top:4px}summary::marker{color:var(--gold);font-size:18px}details>div{padding:0 4px 24px 24px;color:var(--soft)}</style>
+<section class="band" id="resumenes"><div class="head"><h2>Títulos y resúmenes</h2><p>Esta sección se completa a medida que llega la información.</p></div><div id="abs"></div></section>
+
+<section class="band alt" id="info"><div class="head"><h2>Información práctica</h2></div><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr))">
+<div class="card"><h3>Ubicación</h3><p>Universidad Técnica Federico Santa María, Casa Central. Av. España 1680, Valparaíso.</p><p><b style="color:var(--ink)">Sala C201.</b> <span class="pend">Indicaciones dentro del campus por agregar</span></p><p><a href="https://www.google.com/maps/search/?api=1&query=Universidad+T%C3%A9cnica+Federico+Santa+Mar%C3%ADa+Avenida+Espa%C3%B1a+1680+Valpara%C3%ADso">Abrir en Google Maps</a></p></div>
+<div class="card"><h3>En micro</h3><p>Las micros entre Valparaíso y Viña del Mar que van por Av. España pasan frente a la universidad. Pide bajar en «Universidad Santa María».</p></div>
+<div class="card"><h3>En tren</h3><p>Baja en la estación Portales, cruza la pasarela peatonal y sube el cerro por Av. Placeres hasta uno de los accesos superiores del campus.</p></div>
+<div class="card"><h3>En taxi o aplicación</h3><p>Conviene llegar por los accesos superiores: Placeres, Diego Portales o Valdés. Es la mejor opción si vienes con maletas o tienes movilidad reducida.</p></div>
+<div class="card"><h3>Hospedaje</h3><p id="hosp"></p></div><div class="card"><h3>Alimentación</h3><p id="alim"></p></div></div></section>
+
+<style>#comite .about>div>h3{margin-bottom:16px}.lista{list-style:none;margin:0;padding:0}.lista li{border-top:1px solid var(--line);padding:15px 0}.lista b{display:block}.lista span:not(.pend){color:var(--soft)}
+footer{background:#005168;--ink:#fff;--soft:#d5e8ec;--gold:#fff;padding:34px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;color:var(--soft)}footer b{font:500 20px var(--serif);color:var(--ink);margin-right:auto}footer a{padding:10px 0}</style>
+<section class="band" id="comite"><div class="head"><h2>Comité organizador y contacto</h2></div><div class="about"><div><h3>Comité</h3><ul class="lista" id="org"></ul></div><div><h3>Instituciones que apoyan</h3><ul class="lista" id="inst"></ul></div><div><h3>Contacto</h3><ul class="lista" id="mail"></ul></div></div>
+<p style="margin-top:44px"><a href="https://sites.google.com/view/jagv/p%C3%A1gina-principal">Ver la edición anterior, julio de 2024</a></p></section>
+<footer><b>Jornadas de Análisis Geométrico en Valparaíso</b><a href="#programa">Programa</a><a href="#inscripcion">Inscripción</a><span>18 y 19 de enero de 2027</span></footer>
+
+<script>{
+// ======= EDITA AQUÍ: lo que queda vacío ('' o []) aparece en la página como pendiente =======
+const FORMULARIO='https://forms.cloud.microsoft/pages/responsepage.aspx?id=dlZiAicyCkScaLttKd5CBmtg4TZNbbJOt5SDg0xNUNZUMktPQ1FMOTJQQUlQRDE1RFU0WlJUM09YUS4u&route=shorturl';          // enlace al formulario de inscripción
+const PLAZO='26 de diciembre de 2026';
+const HOSPEDAJE='Si lo necesitas, indícalo en el formulario de inscripción. Publicaremos los detalles cuando estén definidos.',ALIMENTACION='';
+const MINICURSO={nombre:'Pedro Gaspar',afil:'Pontificia Universidad Católica de Chile',tema:'Teoría de Morse',titulo:'',resumen:''};
+const CHARLAS=[               // agrega a quienes confirmen
+// {nombre:'Nombre Apellido',afil:'Universidad',titulo:'',resumen:''},
+];
+const COMITE=[['Carolina Rey','USM'],['María Fernanda Espinal','USM'],['Barinia Muñoz','USM'],['Pedro Tobar','USM']];
+const INSTITUCIONES=[['Departamento de Matemática','Universidad Técnica Federico Santa María']];
+const CORREOS=[];             // ejemplo: 'correo@usm.cl'
+// tipo: 'mini', 'charla', 'pausa' u 'otro'. En una charla, el número es su lugar en CHARLAS (0 es la primera)
+const DIAS=[
+['Lunes 18 de enero',[['09:30 – 10:00','pausa','Registro y coffee break'],['10:00 – 11:30','mini','Primera sesión'],['11:30 – 12:00','otro','Discusión libre'],['12:00 – 14:00','pausa','Almuerzo'],['14:00 – 14:45','charla',0],['14:50 – 15:35','charla',1],['15:40 – 16:00','pausa','Coffee break'],['16:00 – 16:45','charla',2]]],
+['Martes 19 de enero',[['09:30 – 10:00','pausa','Coffee break'],['10:00 – 11:30','mini','Segunda sesión'],['11:30 – 12:00','otro','Discusión libre'],['12:00 – 14:00','pausa','Almuerzo'],['14:00 – 14:45','charla',3],['14:50 – 15:35','charla',4],['15:40 – 16:00','pausa','Coffee break'],['16:00 – 16:45','charla',5]]]];
+// ======= FIN =======
+const $=i=>document.getElementById(i),P=t=>`<span class="pend">${t}</span>`;
+$('boton').innerHTML=FORMULARIO?`<a class="btn" href="${FORMULARIO}">Completar el formulario</a>`:'<span class="btn off">Formulario disponible pronto</span>';
+$('plazo').textContent=PLAZO||'Por confirmar';$('hosp').innerHTML=HOSPEDAJE||P('Detalles por confirmar');$('alim').innerHTML=ALIMENTACION||P('Detalles por confirmar');
+$('mini-t').innerHTML=MINICURSO.titulo||`Tema: ${MINICURSO.tema}. `+P('Título por confirmar');
+$('gente').innerHTML=CHARLAS.map(c=>`<article class="card"><h3>${c.nombre}</h3><p>${c.afil}</p></article>`).join('')||'<div class="card" style="grid-column:1/-1"><p>Publicaremos aquí los nombres y afiliaciones a medida que se confirmen las charlas.</p></div>';
+$('abs').innerHTML=[MINICURSO,...CHARLAS].map((c,i)=>`<details ${i?'':'open'}><summary>${c.titulo||(i?'Título por confirmar':'Minicurso sobre '+MINICURSO.tema)}<small>${c.nombre}, ${c.afil}</small></summary><div>${c.resumen||'Resumen por recibir.'}</div></details>`).join('');
+const li=(a,t)=>a.map(([n,x])=>`<li><b>${n}</b><span>${x}</span></li>`).join('')||`<li>${P(t)}</li>`;
+$('org').innerHTML=li(COMITE,'Integrantes por confirmar');$('inst').innerHTML=li(INSTITUCIONES,'')+(INSTITUCIONES.length<2?`<li>${P('Otras instituciones por confirmar')}</li>`:'');
+$('mail').innerHTML=CORREOS.map(c=>`<li><a href="mailto:${c}">${c}</a></li>`).join('')||`<li>${P('Correos por confirmar')}</li>`;
+$('tabs').innerHTML=DIAS.map(([f],i)=>`<button role="tab" id="t${i}" aria-controls="dia">${f}</button>`).join('');
+const T=[...$('tabs').children];
+const show=i=>{T.forEach((b,j)=>{b.setAttribute('aria-selected',i===j);b.tabIndex=i===j?0:-1});$('dia').setAttribute('aria-labelledby','t'+i);
+$('dia').innerHTML=`<div class="top"><h3>${DIAS[i][0]}</h3><span>Sala C201</span></div>`+DIAS[i][1].map(([h,k,x])=>{const c=k==='charla'?CHARLAS[x]:0;
+const b=k==='mini'?`<h3>Minicurso: ${MINICURSO.nombre}</h3><small>${x}${'. '+(MINICURSO.titulo||MINICURSO.tema)}</small>`:k==='charla'?(c?`<h3>${c.nombre}</h3><small>${c.titulo||'Título por confirmar'}</small>`:`<h3>Charla ${x+1}</h3>${P('Conferencista por confirmar')}`):`<h3>${x}</h3>`;
+return`<div class="ev ${k}"><time>${h}</time><div>${b}</div></div>`}).join('')};
+T.forEach((b,i)=>{b.onclick=()=>show(i);b.onkeydown=e=>{if(/^Arrow(Left|Right)$/.test(e.key)){show(1-i);T[1-i].focus()}}});show(0);
+const nav=$('nav'),menu=$('menu'),tog=v=>{nav.classList.toggle('open',v);menu.setAttribute('aria-expanded',nav.classList.contains('open'))};
+menu.onclick=()=>tog();nav.onclick=()=>tog(false);addEventListener('keydown',e=>e.key==='Escape'&&tog(false));
+// malla de la portada: catenoide inclinada, solo líneas
+{const pr=(u,v)=>{const a=Math.cosh(v),x=a*Math.cos(u),y=a*Math.sin(u),t=1.02,Y=v*Math.cos(t)-y*Math.sin(t),g=.62;return((400+(x*Math.cos(g)-Y*Math.sin(g))*128).toFixed(1)+' '+(400-(x*Math.sin(g)+Y*Math.cos(g))*128).toFixed(1))},ln=f=>'M'+Array.from({length:61},(_,k)=>f(k/60)).join('L');let m='';
+for(let i=0;i<30;i++)m+=ln(k=>pr(i/30*2*Math.PI,(k-.5)*3.1));for(let j=0;j<=16;j++)m+=ln(k=>pr(k*2*Math.PI,(j/16-.5)*3.1));$('malla').innerHTML=`<path d="${m}"/>`}
+// catenoide: x=cosh(v)cos(u), y=cosh(v)sen(u), z=v
+const q=[],U=36,V=16,pt=(i,j)=>{const u=i/U*2*Math.PI,v=(j/V-.5)*2.7,a=Math.cosh(v),x=a*Math.cos(u),y=a*Math.sin(u),t=.42;return[200+x*66,160-(v*Math.cos(t)-y*Math.sin(t))*76,y*Math.cos(t)+v*Math.sin(t)]};
+for(let i=0;i<U;i++)for(let j=0;j<V;j++){const p=[pt(i,j),pt(i+1,j),pt(i+1,j+1),pt(i,j+1)],u=(i+.5)/U*2*Math.PI,l=.5+.5*Math.cos(u-3.9);q.push([p.reduce((a,b)=>a+b[2],0),p,l])}
+q.sort((a,b)=>b[0]-a[0]);$('cat').innerHTML=q.map(([,p,l])=>`<path d="M${p.map(a=>a[0].toFixed(1)+' '+a[1].toFixed(1)).join('L')}z" fill="rgb(${[[40,240],[128,236],[160,205]].map(([a,b])=>Math.round(a+(b-a)*l))})" stroke="#00567d" stroke-width=".7"/>`).join('');
+}</script>
+</body></html>
